@@ -1,0 +1,10 @@
+{
+  "name": "baglam-extension",
+  "version": "1.1.1",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Habibeyilmazz/baglam-extension.git" },
+  "description": "Chrome ve Safari için bağlamlı İngilizce–Türkçe kişisel sözlük",
+  "scripts": { "test": "node --test tests/*.test.cjs", "test:browser": "node tests/browser.cjs", "icons": "python3 scripts/icons.py", "package": "python3 scripts/package.py" },
+  "devDependencies": { "playwright": "^1.61.1" }
+}

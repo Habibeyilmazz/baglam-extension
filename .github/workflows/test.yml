@@ -1,0 +1,24 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Syntax checks
+        run: |
+          for file in extension/*.js tests/*.cjs; do node --check "$file"; done
+      - name: Unit and regression tests
+        run: node --test tests/*.test.cjs
+      - name: Validate release package
+        run: python3 scripts/package.py

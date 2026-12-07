@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Bağlam · İngilizce sözlüğüm</title><link rel="icon" href="icons/32.png"><link rel="stylesheet" href="dictionary.css"></head>
+<body><a class="skip" href="#main">Sözlüğe geç</a><div class="layout">
+  <aside><a class="brand" href="dictionary.html"><img src="icons/48.png" width="36" height="36" alt=""><span>bağlam<span class="brand-sub">KİŞİSEL SÖZLÜĞÜM</span></span></a>
+    <p class="side-label">KÜTÜPHANE</p><nav aria-label="Sözlük filtreleri"><button class="nav-item active" data-filter="all" aria-pressed="true">Tüm kelimeler <span id="all-count">0</span></button><button class="nav-item" data-filter="learning" aria-pressed="false">Öğreniyorum <span id="learning-count">0</span></button><button class="nav-item" data-filter="learned" aria-pressed="false">Öğrendim <span id="learned-count">0</span></button></nav>
+    <div class="side-bottom"><span class="language">EN <span>→</span> TR</span><p>Kelimeler geçer.<br>Cümleleri kalsın.</p><button id="settings-open" class="text-button">Ayarlar ve yedekleme</button></div>
+  </aside>
+  <main id="main"><header><div><p class="eyebrow">OKUDUKLARINDAN, DUYDUKLARINDAN.</p><h1>Senin kelimelerin.</h1><p id="summary" class="muted">Sözlüğün yükleniyor…</p></div><button class="primary" id="add">+ Kelime ekle</button></header>
+    <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Kelime, çeviri, cümle veya not ara" placeholder="Kelime, cümle veya notlarında ara…"></label><label class="sort"><span>Sırala</span><select id="sort"><option value="recent">Son eklenen</option><option value="alpha">A → Z</option></select></label></div>
+    <p id="status" class="notice" role="status" aria-live="polite"></p><button id="undo" hidden>Silinen kelimeyi geri al</button>
+    <div id="entries" class="entries"></div><div id="empty" class="empty" hidden><div class="empty-mark" aria-hidden="true">Aa</div><h2>İlk kelimene yer aç.</h2><p>Bir sayfada İngilizce kelimeyi seç.<br>Sağ tık → Bağlam ile cümlesini de sakla.</p><button id="empty-add">İlk kelimemi ekle</button></div>
+  </main></div>
+  <dialog id="editor-dialog" aria-label="Kelime düzenle"><div id="editor"></div></dialog>
+  <dialog id="settings" aria-labelledby="settings-title"><div class="dialog-head"><h2 id="settings-title">Ayarlar ve yedekleme</h2><button id="settings-close" aria-label="Ayarları kapat">×</button></div>
+    <label class="toggle"><input type="checkbox" id="online"> Çevrimiçi çeviriyi aç</label><p class="muted small">Çeviri için seçtiğin kelime MyMemory’ye gönderilir. Cümle, yalnız ilgili çeviri düğmesine bastığında gönderilir. Kaynak adresin ve notun gönderilmez. Hizmetin kotası ve çeviri kalitesi değişebilir.</p>
+    <hr><h3>Sözlüğün sende kalsın.</h3><p class="muted small">Chrome ve Safari kayıtları ayrıdır. JSON yedeğiyle diğer tarayıcıya aktar; içe aktarma mevcut kelimeleri koruyarak birleştirir.</p><div class="actions"><button id="export-json">JSON yedeği indir</button><button id="import-button">Yedeği içe aktar</button><input id="import-file" type="file" accept=".json,application/json" hidden></div>
+    <h3>Obsidian’a taşı.</h3><p class="muted small">Markdown çıktısını Obsidian kasana sürükleyebilirsin. Bu işlem kasana otomatik yazmaz.</p><button id="export-md">Markdown indir</button><p class="muted small">Kayıtlar bu tarayıcı profilinde saklanır. Eklentiyi kaldırmadan önce JSON yedeği al. Otomatik tarayıcılar arası eşitleme yoktur.</p><p id="settings-status" class="notice" role="status" aria-live="polite"></p>
+  </dialog>
+  <script src="core.js"></script><script src="ui.js"></script><script src="dictionary.js"></script>
+</body></html>

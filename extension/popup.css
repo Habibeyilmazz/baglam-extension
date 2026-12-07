@@ -1,0 +1,7 @@
+/* Explicit document width avoids a circular vw constraint during popup sizing. */
+html{color-scheme:dark;background:#101f2b;width:420px;min-width:420px;margin:0;padding:0;font-size:14px}
+body{margin:0;padding:0;width:420px;min-width:420px;overflow-x:hidden}
+#editor{display:block;width:420px;min-width:420px}
+html.window{width:auto;min-width:300px}
+html.window body{width:auto;min-width:300px;max-width:600px;margin:0 auto}
+html.window #editor{width:100%;min-width:0}

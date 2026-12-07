@@ -1,0 +1,22 @@
+# Private signing material and local browser packages
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.crx
+.env
+.env.*
+!.env.example
+
+# Local state, generated builds, and browser profiles
+.DS_Store
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+safari-project/
+*.xcuserstate
+xcuserdata/
+*.log
